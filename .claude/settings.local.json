@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npm run build:api:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl -s \"http://localhost:3001/api/member-data?email=anant.b@1to10x.com\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
